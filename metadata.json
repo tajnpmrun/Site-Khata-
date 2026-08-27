@@ -1,0 +1,8 @@
+{
+  "name": "Remix SiteKhata",
+  "description": "Tiles \u0026 Marble Contractor Management ERP for sites, labour attendance, ledgers, tool tracking, repairs, billing, party receivables, and site profitability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
